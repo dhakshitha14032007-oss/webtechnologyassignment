@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking Confirmed | Hotel Stay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+<span></span><span></span><span></span>
+</button>
+
+<div class="app">
+
+<aside class="sidebar" id="sidebar">
+
+<div class="brand">
+<span class="brand-icon">&#9728;</span>
+<div>
+<p class="brand-sub">Hotel</p>
+<h2 class="brand-name">Bluewave Stay</h2>
+</div>
+</div>
+
+<nav class="nav">
+<a href="#" class="nav-link active">Your stay <span class="dot"></span></a>
+<a href="#" class="nav-link">The house</a>
+<a href="#" class="nav-link">Around town</a>
+<a href="#" class="nav-link">Breakfast</a>
+<a href="#" class="nav-link">Messages</a>
+</nav>
+
+<div class="weather-card">
+<p class="weather-label">Today in Cassis</p>
+<p class="weather-temp">27&deg;</p>
+<p class="weather-desc">Sunny &middot; light breeze</p>
+</div>
+
+<div class="sidebar-footer">
+<p>EST. 1997</p>
+<p>Bluewave Stay &middot; 12 Rue des Oliviers &middot; Cassis</p>
+<p>&copy; 2026 Bluewave Stay</p>
+</div>
+
+</aside>
+
+<main class="content">
+
+<div class="content-header">
+<p class="breadcrumb">BOOKING &middot; CONFIRMED</p>
+<div class="header-row">
+<h1 class="welcome">Welcome, <span class="accent">Lucia.</span></h1>
+<div class="header-actions">
+<button class="btn btn-ghost">Print receipt</button>
+<button class="btn btn-solid">Add to calendar</button>
+</div>
+</div>
+</div>
+
+<div class="cards-row">
+
+<div class="receipt-card">
+<div class="receipt-top">
+<span class="receipt-label">RECEIPT</span>
+<span class="receipt-no">No. BW-2026-8431-AH</span>
+</div>
+<h3 class="receipt-title">Your stay</h3>
+
+<div class="stay-dates">
+<div>
+<p class="date-label">CHECK IN</p>
+<p class="date-value">25 Apr</p>
+<p class="date-sub">Saturday &middot; 15:00</p>
+</div>
+<div>
+<p class="date-label">CHECK OUT</p>
+<p class="date-value">29 Apr</p>
+<p class="date-sub">Wednesday &middot; 11:00</p>
+</div>
+</div>
+
+<ul class="receipt-lines">
+<li><span>Room &middot; Ocean View &times; 4 nights</span><span>&euro;620.00</span></li>
+<li><span>Breakfast &times; 2 guests</span><span>&euro;96.00</span></li>
+<li><span>Tourist tax</span><span>&euro;14.40</span></li>
+</ul>
+
+<div class="receipt-total">
+<span>TOTAL PAID</span>
+<span>&euro;730.40</span>
+</div>
+</div>
+
+<div class="welcome-card">
+<span class="welcome-tag">WELCOME CARD</span>
+<span class="welcome-icon">&#9728;</span>
+<p class="welcome-note-label">A note from your host,</p>
+<h3 class="host-name">Margaux.</h3>
+<p class="welcome-text">We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat &mdash; Poivre &mdash; pretending not to notice you.</p>
+<p class="welcome-room-label">ROOM</p>
+<p class="welcome-room">Ocean View</p>
+</div>
+
+</div>
+
+<div class="info-grid">
+
+<article class="info-card">
+<div class="info-top">
+<span class="info-icon icon-red">&#127968;</span>
+<span class="info-tag">ARRIVAL</span>
+<span class="info-num">01</span>
+</div>
+<h4 class="info-title">Check-in from 15:00</h4>
+<p class="info-sub">Sat, 25 April</p>
+<p class="info-text">Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.</p>
+</article>
+
+<article class="info-card">
+<div class="info-top">
+<span class="info-icon icon-blue">&#128225;</span>
+<span class="info-tag">WIFI</span>
+<span class="info-num">02</span>
+</div>
+<h4 class="info-title">Bluewave &middot; Guest</h4>
+<p class="info-sub">Password below</p>
+
+<div class="wifi-row">
+<span class="wifi-label">NETWORK</span>
+<span class="wifi-value">Bluewave &middot; Guest</span>
+</div>
+<div class="wifi-row">
+<span class="wifi-label">PASSWORD</span>
+<span class="wifi-value" id="wifiPassword">cassis-2026</span>
+<button class="copy-btn" id="copyBtn" type="button">Copy</button>
+</div>
+</article>
+
+<article class="info-card">
+<div class="info-top">
+<span class="info-icon icon-orange">&#127869;</span>
+<span class="info-tag">BREAKFAST</span>
+<span class="info-num">03</span>
+</div>
+<h4 class="info-title">Served 8 &ndash; 10:30</h4>
+<p class="info-sub">On the terrace</p>
+<p class="info-text">Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.</p>
+</article>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
